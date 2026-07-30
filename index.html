@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Stay | Luxury Hotel Booking</title>
+    <meta name="description" content="Book your dream stay at Royal Stay with luxury rooms, spa, pool, and fine dining." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#">Royal Stay</a>
+        <div class="nav-links">
+          <a href="#rooms">Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow">Luxury Escape • City Center</p>
+          <h1>Book your perfect stay in comfort and style.</h1>
+          <p class="hero-text">
+            Discover premium suites, breathtaking views, and world-class hospitality
+            for your next getaway.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Reserve Now</a>
+            <a href="#rooms" class="btn btn-secondary">Explore Rooms</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4.9/5</strong>
+              <span>Guest Rating</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Concierge</span>
+            </div>
+            <div>
+              <strong>Free</strong>
+              <span>Airport Pickup</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card" id="booking">
+          <h2>Check Availability</h2>
+          <form id="bookingForm">
+            <label>
+              Check-in
+              <input type="date" id="checkIn" required />
+            </label>
+            <label>
+              Check-out
+              <input type="date" id="checkOut" required />
+            </label>
+            <label>
+              Guests
+              <select id="guests" required>
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+              </select>
+            </label>
+            <label>
+              Room Type
+              <select id="roomType" required>
+                <option value="Deluxe Suite">Deluxe Suite</option>
+                <option value="Ocean View">Ocean View</option>
+                <option value="Executive Loft">Executive Loft</option>
+              </select>
+            </label>
+            <button class="btn btn-primary full-width" type="submit">Check Availability</button>
+          </form>
+          <p id="bookingMessage" class="booking-message">Your booking summary will appear here.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container" id="rooms">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Rooms</p>
+          <h2>Stay in extraordinary comfort</h2>
+        </div>
+        <div class="room-grid">
+          <article class="room-card">
+            <h3>Deluxe Suite</h3>
+            <p>Elegant interiors, king bed, and premium amenities.</p>
+            <div class="room-meta">
+              <span>$220/night</span>
+              <button class="mini-btn" data-room="Deluxe Suite">Book</button>
+            </div>
+          </article>
+          <article class="room-card">
+            <h3>Ocean View</h3>
+            <p>Panoramic views and a private balcony for serene mornings.</p>
+            <div class="room-meta">
+              <span>$310/night</span>
+              <button class="mini-btn" data-room="Ocean View">Book</button>
+            </div>
+          </article>
+          <article class="room-card">
+            <h3>Executive Loft</h3>
+            <p>Perfect for business travelers with a workspace and lounge.</p>
+            <div class="room-meta">
+              <span>$280/night</span>
+              <button class="mini-btn" data-room="Executive Loft">Book</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="amenities">
+        <div class="container amenity-grid">
+          <div>
+            <p class="eyebrow">Why Guests Love Us</p>
+            <h2>Everything you need for a memorable stay</h2>
+            <p>
+              From a rooftop pool and wellness spa to gourmet dining and fast concierge
+              service, Royal Stay offers an elevated experience.
+            </p>
+          </div>
+          <div class="amenities-list">
+            <div>🌊 Rooftop Pool</div>
+            <div>🧘 Wellness Spa</div>
+            <div>🍽️ Fine Dining</div>
+            <div>🚗 Airport Transfer</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Guest Stories</p>
+          <h2>Trusted by travelers worldwide</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“The service feels personal, luxurious, and effortless.”</p>
+            <strong>— Maya, London</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Beautiful rooms with an amazing breakfast buffet every morning.”</p>
+            <strong>— Daniel, Toronto</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Perfect for a relaxing weekend getaway with family.”</p>
+            <strong>— Sara, Dubai</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="contact">
+        <div class="cta-card">
+          <h2>Ready to plan your trip?</h2>
+          <p>Reserve your stay today and enjoy premium comfort with our concierge team.</p>
+          <a href="mailto:hello@royalstay.com" class="btn btn-primary">Contact Us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <span>© 2026 Royal Stay</span>
+        <span>Luxury Hotel Booking Experience</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
